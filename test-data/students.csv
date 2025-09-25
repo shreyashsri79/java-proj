@@ -1,0 +1,4 @@
+# Students Data
+# Format: regNo,fullName,email,dateOfBirth(YYYY-MM-DD)
+S001,John Doe,john.doe@example.com,2000-01-15
+S002,Jane Smith,jane.smith@example.com,2001-05-20
